@@ -9,5 +9,4 @@ OQQWall_RUST 是 OQQWall 的 Rust 单机版重写：通过 NapCat/OneBot 接入 
 > 注意：NapCat/OneBot 属于 QQ 非官方接入方式，存在账号风控风险；请自行评估并在可控账号上使用。
 
 ## 已知限制（当前阶段）
-- 仍在快速迭代中：部分原版功能（Web 审核、NapCat 内部管理、自动重新登录等）可能“未支持/待接入”，以 `docs/config.md` 的状态标注为准。
-- 持久化（journal/snapshot/blob）逐步接入中；相关设计与约束见 `docs/engineering.md`。
+- 仍在快速迭代中：部分原版功能可能“未支持/待接入”，以 `docs/config.md` 的状态标注为准。
