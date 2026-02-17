@@ -1,5 +1,5 @@
 # <div align=center >文档</div>
-### <div align=center > [快速开始](https://github.com/gfhdhytghd/OQQWall_rust/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B) | 全部文档</div>
+## <div align=center > [快速开始](https://github.com/gfhdhytghd/OQQWall_rust/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B) | 全部文档</div>
 
 ## 简介
 OQQWall_RUST 是 OQQWall 的 Rust 单机版重写：通过 NapCat/OneBot 接入 QQ 投稿，经过“聚合 → 成稿 → PNG 渲染 → 审核群指令 → 排程 → QQ 空间发送”的流水线，尽量保持原版的群内操作体验。
